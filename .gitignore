@@ -1,0 +1,9 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/API/obj
+/API/bin/Debug/net8.0
+/APITest/bin/Debug/net8.0
+/APITest/obj
+/API/.vs
